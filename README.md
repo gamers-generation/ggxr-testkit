@@ -1,23 +1,99 @@
 # GGXR Test Kit
 
-A display and XR-glasses test kit for Windows by Gamers' Generation: test patterns, motion and timing tests, HDR and audio checks, made for testing monitors, handhelds and XR glasses.
+Free display tests for monitors, gaming handhelds and XR glasses, on Windows and Android. It checks pixels, uniformity, colour, HDR, sharpness, motion, frame timing, field of view, touch and sound.
 
-## Download
+**[Download the latest version](../../releases/latest)** · [Install](#install) · [How to use it](#how-to-use-it) · [Source code](https://github.com/gamers-generation/ggxr-testkit-source)
 
-Get the latest version from [Releases](../../releases). No install is needed: each download runs from the folder you put it in and keeps its settings, reports and media in a `data` folder next to the exe. To remove it, delete the folder.
+![The Windows app's home screen, with the test list on the left and the Quick check button](images/windows-home.png)
 
-- **Lite exe** (`GGXR-Test-Kit-Lite-<version>.exe`, about 110 MB): one file, double-click to run. It has no media inside and offers the media pack download on first start.
-- **Lite zip** (`GGXR-Test-Kit-Lite-<version>.zip`, about 150 MB): the same app as a folder; it starts faster than the single exe. Unzip and run `GGXR Test Kit.exe`.
-- **Full zip** (`GGXR-Test-Kit-<version>.zip`, about 1.2 GB): the app with the media pack inside, for PCs that should not download anything.
+## About this app
 
-Lite and Full run the same tests. The media pack (test videos, HDR patterns, music) is about 1.1 GB and comes from [gamers-generation/ggxr-media](https://github.com/gamers-generation/ggxr-media/releases). Lite downloads it only when you click Download now. You can also say Later, which keeps the pattern and motion tests working, or point it at a folder with the pack.
+This app was created with the help of Claude Code for the display tests, comparisons and reviews on my YouTube channel, [Gamers' Generation](https://www.youtube.com/@gamers-generation). It is free and will remain free.
 
-**Installer (optional):** `GGXR-Test-Kit-Setup-<version>.exe` installs the app like any Windows program, for automatic updates. Installed copies keep their data in your user profile and can update themselves when "Check for app updates" is on.
+Any support, such as suggestions or donations, is graciously welcome:
 
-The exe files aren't code-signed yet, so Windows SmartScreen may warn on first run: click "More info", then "Run anyway".
+- **Suggestions and bug reports:** [open an issue](../../issues).
+- **Donations:** [Patreon](https://www.patreon.com/gamersgeneration) or a [YouTube channel membership](https://www.youtube.com/channel/UCG8MUJLalli2OqdWkHO5H9w/join).
+
+## Screenshots
+
+| Motion clarity settings | Sharpness chart |
+|---|---|
+| ![Motion clarity page with speed and background settings](images/windows-motion.png) | ![Sharpness chart with line pairs, text, greys and colours](images/test-chart.png) |
+| **Geometry test** | **Android app** |
+| ![Geometry grid with circles and overscan borders](images/test-geometry.png) | ![Android app showing the list of tests](images/android-tests.png) |
+
+## Platforms
+
+| Platform | Status |
+|---|---|
+| Windows 10 and 11 | Available |
+| Android 8.0 or newer (phones, tablets and handhelds) | Available |
+| Linux | Planned, no date yet |
+
+## Install
+
+All files are on the [latest release](../../releases/latest) page.
+
+### Windows
+
+Pick one:
+
+| File | Best for |
+|---|---|
+| `GGXR-Test-Kit-Lite-<version>.exe` (about 110 MB) | Trying it out. One file, nothing to install. |
+| `GGXR-Test-Kit-Lite-<version>.zip` (about 150 MB) | The same app as a folder. It starts faster. |
+| `GGXR-Test-Kit-<version>.zip` (about 1.2 GB) | PCs without internet. The test videos and music are included. |
+| `GGXR-Test-Kit-Setup-<version>.exe` (about 120 MB) | Installing it like a normal program, with automatic updates. |
+
+1. Download the file. If it's a zip, right-click it and choose **Extract All**.
+2. Open the Lite or Setup exe, or `GGXR Test Kit.exe` in the extracted folder.
+3. If Windows shows a blue "Windows protected your PC" box, click **More info**, then **Run anyway**. The next section explains why.
+4. The Lite and Setup versions offer to download the test videos and music (about 1.1 GB). Choose **Later** to skip it; the pattern and motion tests work without it.
+
+The Lite and Full versions keep everything in a `data` folder next to the app. To remove them, delete the folder.
+
+### Why Windows shows a warning
+
+The app isn't code-signed. A signing certificate is a recurring cost that this free project can't cover right now, so Windows lists the publisher as unknown. The [full source code](https://github.com/gamers-generation/ggxr-testkit-source) is public if you'd like to check it or build it yourself. Please only download the app from this page.
+
+### Android
+
+1. On your device, download `GGXR-Test-Kit-<version>.apk`.
+2. Open it. If Android asks, allow your browser or file manager to install unknown apps.
+3. Tap **Install**. To update later, install the newer APK over the old one; your settings stay.
+
+The app isn't on Google Play. The release notes list the APK's checksum and signing certificate if you want to verify it.
+
+## How to use it
+
+1. Connect the screen or glasses you want to test.
+2. On Windows, choose that screen under **Target** at the top. On Android, tests move to USB-C glasses or a monitor when one is connected.
+3. Start with **Quick check** on Windows, a guided check of about 3 minutes, or pick any test from the list.
+4. On Windows, press **Open test**. On Android, tap the test.
+5. To leave a test, press **Esc**, or **Back** on Android.
+
+A few things that help:
+
+- **Swap displays** moves the running test to the other screen. The Windows shortcut is Ctrl+Shift+S.
+- **Simple or Advanced:** the app starts in Simple. For more settings and filming tools, switch to Advanced at the top of **Menu** on Windows or the **More** tab on Android.
+- **My media** lets you add your own videos and music to the players. Your files stay on your device.
+
+### Controller
+
+| Button | In a test | While a video or song plays |
+|---|---|---|
+| A | Tap or start | Play or pause |
+| B / X | Next / previous pattern | Next / previous item |
+| Y | Back | Back |
+| Left or right stick | | Left and right: 1 second. Up and down: 10 seconds. |
+| Select (View, - or Create) | Swap displays | Swap displays |
+| Select + Start | Close | Close |
+
+The first time you use a controller, the app asks you to press A so it can tell Xbox and Nintendo layouts apart.
+
+> **Photosensitivity:** some patterns flash. Tests that flash faster than 3 times a second show a warning first.
 
 ## Licence
 
-The app's code is licensed under the GPL-3.0. The source code, including the Android app, is at [gamers-generation/ggxr-testkit-source](https://github.com/gamers-generation/ggxr-testkit-source). The GGXR name, the GG logo and the crown are reserved by Gamers' Generation and are not covered by that licence. The test media in the packs carry their own licences, listed in each pack's `LICENSES.json`.
-
-Some patterns flash. Tests that flash faster than 3 times a second are behind a photosensitivity warning.
+The code is licensed under the GPL-3.0, and the source, including the Android app, is at [gamers-generation/ggxr-testkit-source](https://github.com/gamers-generation/ggxr-testkit-source). The GGXR name, the GG logo and the crown are reserved by Gamers' Generation and aren't covered by that licence. The [test media](https://github.com/gamers-generation/ggxr-media/releases) has its own licences, listed in each pack's `LICENSES.json`.
