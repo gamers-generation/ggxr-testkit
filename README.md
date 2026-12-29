@@ -1,4 +1,6 @@
-# GGXR Test Kit
+# HPDL: Handheld & Portable Display Lab
+
+*Called GGXR Test Kit up to version 0.2.0. Same app, same page: existing installs update normally.*
 
 Free display tests for monitors, gaming handhelds and XR glasses, on Windows and Android. It checks pixels, uniformity, colour, HDR, sharpness, motion, frame timing, field of view, touch and sound.
 
@@ -41,13 +43,13 @@ Pick one:
 
 | File | Best for |
 |---|---|
-| `GGXR-Test-Kit-Lite-<version>.exe` (about 110 MB) | Trying it out. One file, nothing to install. |
-| `GGXR-Test-Kit-Lite-<version>.zip` (about 150 MB) | The same app as a folder. It starts faster. |
-| `GGXR-Test-Kit-<version>.zip` (about 1.2 GB) | PCs without internet. The test videos and music are included. |
-| `GGXR-Test-Kit-Setup-<version>.exe` (about 120 MB) | Installing it like a normal program, with automatic updates. |
+| `HPDL-Lite-<version>.exe` (about 110 MB) | Trying it out. One file, nothing to install. |
+| `HPDL-Lite-<version>.zip` (about 150 MB) | The same app as a folder. It starts faster. |
+| `HPDL-<version>.zip` (about 1.2 GB) | PCs without internet. The test videos and music are included. |
+| `HPDL-Setup-<version>.exe` (about 120 MB) | Installing it like a normal program, with automatic updates. |
 
 1. Download the file. If it's a zip, right-click it and choose **Extract All**.
-2. Open the Lite or Setup exe, or `GGXR Test Kit.exe` in the extracted folder.
+2. Open the Lite or Setup exe, or `HPDL.exe` in the extracted folder.
 3. If Windows shows a blue "Windows protected your PC" box, click **More info**, then **Run anyway**. The next section explains why.
 4. The Lite and Setup versions offer to download the test videos and music (about 1.1 GB). Choose **Later** to skip it; the pattern and motion tests work without it.
 
@@ -59,7 +61,7 @@ The app isn't code-signed. A signing certificate is a recurring cost that this f
 
 ### Android
 
-1. On your device, download `GGXR-Test-Kit-<version>.apk`.
+1. On your device, download `HPDL-<version>.apk`.
 2. Open it. If Android asks, allow your browser or file manager to install unknown apps.
 3. Tap **Install**. To update later, install the newer APK over the old one; your settings stay.
 
@@ -96,4 +98,4 @@ The first time you use a controller, the app asks you to press A so it can tell 
 
 ## Licence
 
-The code is licensed under the GPL-3.0, and the source, including the Android app, is at [gamers-generation/ggxr-testkit-source](https://github.com/gamers-generation/ggxr-testkit-source). The GGXR name, the GG logo and the crown are reserved by Gamers' Generation and aren't covered by that licence. The [test media](https://github.com/gamers-generation/ggxr-media/releases) has its own licences, listed in each pack's `LICENSES.json`.
+The code is licensed under the GPL-3.0, and the source, including the Android app, is at [gamers-generation/ggxr-testkit-source](https://github.com/gamers-generation/ggxr-testkit-source). The HPDL and GGXR names, the GG logo and the crown are reserved by Gamers' Generation and aren't covered by that licence. The [test media](https://github.com/gamers-generation/ggxr-media/releases) has its own licences, listed in each pack's `LICENSES.json`.
