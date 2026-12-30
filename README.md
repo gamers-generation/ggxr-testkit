@@ -64,6 +64,9 @@ The app isn't code-signed. A signing certificate is a recurring cost that this f
 1. On your device, download `HPDL-<version>.apk`.
 2. Open it. If Android asks, allow your browser or file manager to install unknown apps.
 3. Tap **Install**. To update later, install the newer APK over the old one; your settings stay.
+4. The app comes with a few test clips. To get the full set (about 1.1 GB), open the **Media** tab and choose **Download** under Public media pack.
+
+To find out about new versions, use **Check for updates** under **More**. The app can also check each time it starts, if you turn that on.
 
 The app isn't on Google Play. The release notes list the APK's checksum and signing certificate if you want to verify it.
 
@@ -91,6 +94,8 @@ A few things that help:
 | Left or right stick | | Left and right: 1 second. Up and down: 10 seconds. |
 | Select (View, - or Create) | Swap displays | Swap displays |
 | Select + Start | Close | Close |
+
+In menus, **A** selects and **B** goes back. You can change the buttons under **Controller**, in **Menu** on Windows or the **More** tab on Android.
 
 The first time you use a controller, the app asks you to press A so it can tell Xbox and Nintendo layouts apart.
 
